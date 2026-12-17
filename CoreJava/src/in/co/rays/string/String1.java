@@ -14,6 +14,6 @@ public class String1 {
 		//System.out.println(name.toUpperCase());
 		//System.out.println(name.startsWith("Vijay"));
 		//System.out.println(name.endsWith("han"));
-		System.out.println(name.substring(6));
+		System.out.println(name.substring(0,5));
 	}
 }
