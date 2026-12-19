@@ -6,9 +6,11 @@ public class TestAccount {
 		
 		a.setNumber("101");
 		a.setAccountType("Saving");
-		
+		a.setBalance(10000);
 		System.out.println(a.getNumber());
 		System.out.println(a.getAccountType()); 
+		System.out.println("deposited amount = "+a.deposit(1000));
+		System.out.println(a.withdraw())
 		
 	}
 }

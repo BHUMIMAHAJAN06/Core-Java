@@ -17,6 +17,9 @@ public class Account {
 	public String getAccountType() {
 		return accountType;
 	}
+	public void setBalance(double balance) {
+		this.balance=balance;
+	}
 	public double getBalance() {
 		return balance;
 	}
