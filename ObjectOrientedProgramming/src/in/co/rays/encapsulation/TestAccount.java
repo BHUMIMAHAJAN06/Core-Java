@@ -10,7 +10,7 @@ public class TestAccount {
 		System.out.println(a.getNumber());
 		System.out.println(a.getAccountType()); 
 		System.out.println("deposited amount = "+a.deposit(1000));
-		System.out.println(a.withdraw())
+		System.out.println("remaining balance = "+a.withdraw(2000));
 		
 	}
 }

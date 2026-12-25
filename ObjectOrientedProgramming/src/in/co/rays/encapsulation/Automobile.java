@@ -20,6 +20,4 @@ public class Automobile {
 	public int getSpeed(){
 		return speed;
 	}
-	
-	
 }
